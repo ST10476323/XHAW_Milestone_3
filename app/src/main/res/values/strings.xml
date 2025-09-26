@@ -1,0 +1,343 @@
+<resources>
+    <string name="app_name">XHAW_App (3)</string>
+
+    <!-- navigation -->
+    <string name="home">Home</string>
+    <string name="six_week_courses">6 Week Courses</string>
+    <string name="six_month_courses">6 Month Courses</string>
+    <string name="price">Price</string>
+    <string name="student_testimonial">Student Testimonial</string>
+    <string name="contact">Contact</string>
+
+    <!-- Home details -->
+    <string name="Total_coureses">7 Total Courses</string>
+    <string name="Total_students">500+Students</string>
+    <string name="Success_rate">95% Success Rate</string>
+    <string name="Average_ratings">4.8 Average Rating</string>
+
+    <!-- course studends, ratings, start date and center info  -->
+    <string name="First_Aid_students">120 students enrolled</string>
+    <string name="sewing_students">85 students enrolled</string>
+    <string name="Garden_Main_students">65 students enrolled</string>
+    <string name="landscaoing_students">65 students enrolled</string>
+    <string name="life_students">150 students enrolled</string>
+    <string name="Child_mind_students">75 students enrolled</string>
+    <string name="Cooking_students">110 students enrolled</string>
+
+    <string name="First_Aid_rating">4.9 rating</string>
+    <string name="sewing_rating">4.8 rating</string>
+    <string name="Garden_Main_rating">4.7 rating</string>
+    <string name="landscaoing_rating">4.7 rating</string>
+    <string name="life_rating">4.9 rating</string>
+    <string name="Child_mind_rating">4.8 rating</string>
+
+    <string name="First_Aid_start">Next start: March 15, 2025</string>
+    <string name="sewing_start">Next start: March 22, 2025</string>
+    <string name="Garden_Main_start">Next start: March 24, 2025</string>
+    <string name="landscaoing_start">Next start: March 24, 2025</string>
+    <string name="life_start">Next start: March 29, 2025</string>
+    <string name="Child_mind_start">Next start: March 10, 2025</string>
+    <string name="Cooking_start">Next start: March 17, 2025</string>
+
+    <string name="First_Aid_place">Multiple campuses available</string>
+    <string name="sewing_place">Main campus workshop</string>\
+    <string name="Garden_Main_place">Training gardens</string>
+    <string name="landscaoing_place">Training gardens</string>
+    <string name="life_place">Conference room and online hybrid</string>
+    <string name="Child_mind_place">Childcare training center</string>
+    <string name="Cooking_place">Professional kitchen  facility</string>
+
+
+    <!-- body -->
+    <string name="Six_month_home">6-Month Courses</string>
+    <string name="Six_week_home">6-Week Courses</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="enroll_now">Enroll now</string>
+    <string name="download_brochure">Download Brochure</string>
+    <string name="contact_admissions">Contact Admissions</string>
+    <string name="schedule_visit">Schedule Campus Visit</string>
+    <string name="Learn_more">Learn more</string>
+    <string name="Fees_button">Fees</string>
+
+    <string name="Home_title">Empowering the nation</string>
+    <string name="First_Aid_care_title">First Aid Certification</string>
+    <string name="sewing_title">Professional Sewing and Tailoring</string>
+    <string name="garden_care_title">Garden Care and Maintenance</string>
+    <string name="Landscaping_care_title">Landscape Design and Services</string>
+    <string name="Cooking_care_title">Nutritious Family Cooking</string>
+    <string name="Child_Minding_care_title">Professional Child Minding</string>
+    <string name="LifeSkill_care_title">Life Skills Development</string>
+    <string name="Contact_title">Contact US</string>
+
+    <string name="about_this_course">About this Course</string>
+    <string name="course_information">Course Information</string>
+
+    <string name="Home_intro">Transforms your future with our comprehensive skills development courses. Choose
+        from professional six-month programs or focused six-week workshops.
+        6-Month Courses </string>
+    <string name="sewing_course_intro">To provide alterations and new garment tailoring services</string>
+    <string name="course_intro">To provide basic knowledge of watering, pruning and planting in a domestic garden</string>
+    <string name="Landscaping_course_intro">To provide landscaping services for new and established gardens</string>
+    <string name="Cooking_course_intro">To prepare and cook nutritious family meals</string>
+    <string name="garden_care_course_intro">To provide basic knowledge of watering, pruning and planting in a domestic garden</string>
+
+    <string name="what_you_will_learn">What You Will Learn</string>
+    <string name="schedule_and_format">Schedule and Format</string>
+    <string name="class_times">Class Times:</string>
+
+    <string name="course_price">Course price   R.1,500</string>
+    <string name="need_more_info">Need More Information?</string>
+    <string name="contact_admissions_text">Have questions about this course? Our admissions team is here to help.</string>
+
+    <string name="First_Aid_overview">
+   Our comprehensive First Aid course provides you with essential first aid awareness and basic life support skills needed to respond effectively to medical emergencies.
+        This 6-month program combines theoretical knowledge with hands-on practical training to ensure you are prepared for real-world emergency situations.
+    </string>
+    <string name="garden_course_overview">
+    Gain essential knowledge for domestic garden care with our practical 6-week Garden Maintenance course.
+    This program focuses on providing you with basic knowledge of watering, pruning and planting techniques specifically for domestic gardens.
+    </string>
+    <string name="sewing_course_overview">
+        Master the art of professional sewing and tailoring with our comprehensive 6-month course. Learn to provide high-quality alterations and create
+        beautiful new garments from scratch. This hands-on program will equip you with the skills needed to start your own tailoring business or work in the fashion industry.
+    </string>
+    <string name="Landscaping_course_overview">
+    Learn to provide professional landscaping services for both new and established gardens with our comprehensive 6-month program. This hands-on course combines design principles
+        with practical implementation skills, preparing you for a rewarding career in landscaping and garden design.
+    </string>
+    <string name="LifeSkill_course_overview">
+    Empower yourself with essential life skills that will help you navigate basic life necessities with confidence. This comprehensive 6-month program covers fundamental skills
+        that every adult needs to function effectively in modern society.
+    </string>
+    <string name="Child_Minding_course_overview">
+    Learn essential skills for providing basic child and baby care with our intensive 6-week Child Minding course. This program is designed to give you practical knowledge and
+        hands-on experience in caring for children from birth through the toddler years.
+    </string>
+    <string name="Cooking_course_overview">
+    Learn to prepare and cook nutritious family meals with our focused 6-week cooking course. This practical program emphasizes healthy cooking techniques and meal planning to
+        help you provide nutritious, delicious meals for your family.
+    </string>
+
+
+    <string name="First_Aid_description">
+     You will learn from certified instructors with years of emergency response experience. The course includes both classroom instruction and practical workshops where you will practice
+        on mannequins and simulation equipment.
+    </string>
+    <string name="garden_course_description">
+    Learn hands-on in our demonstration gardens, working with a variety of indigenous and exotic plants.
+    You will gain practical skills for maintaining a healthy, beautiful domestic garden that can be immediately applied to your own outdoor space.
+    </string>
+    <string name="sewing_course_description">
+        Our fully equipped workshop features modern sewing machines, sergers, and all the tools you need. Small class sizes ensure personalized attention
+        from experienced tailors and seamstresses.
+    </string>
+    <string name="Landscaping_course_description">
+     You will work in our extensive training gardens and greenhouse facilities, learning to transform outdoor spaces into beautiful, functional landscapes.
+        The program covers both residential and commercial landscaping techniques.
+    </string>
+    <string name="LifeSkill_course_description">
+        Our experienced facilitators use interactive workshops, practical exercises, and personalized coaching to help you develop practical skills that
+        will benefit you in all areas of life, from financial literacy to basic communication skills.
+    </string>
+    <string name="Child_Minding_course_description">
+    Our program combines theoretical knowledge with practical experience in our simulated home environment, preparing you for professional childcare
+        opportunities or improving your own parenting skills.
+    </string>
+    <string name="Cooking_course_description">
+    Learn in our professional-grade kitchen facility with modern equipment and expert chef instructors. All ingredients and recipes are provided for
+        your learning experience, with a focus on affordable, healthy ingredients.
+    </string>
+
+
+    <string name="First_Aid_course_details">
+    Category: Healthcare and Safety&#10;&#10;
+    Level: Beginner to Intermediate&#10;&#10;
+    Prerequisites: No prior experience required&#10;&#10;
+    Materials: All training materials and equipment provided&#10;&#10;
+    Certification: Nationally recognized First Aid certification
+    </string>
+    <string name="garden_course_details">
+    Category: Horticulture&#10;&#10;
+    Level: Beginner&#10;&#10;
+    Prerequisites: Interest in plants and outdoor work&#10;&#10;
+    Materials: Basic tools provided&#10;&#10;
+    Certification: Garden Maintenance Certificate
+    </string>
+    <string name="sewing_course_details">
+    Category: Crafts and Design&#10;&#10;
+    Level: Beginner to Advanced&#10;&#10;
+    Prerequisites: Basic fine motor skills&#10;&#10;
+    Materials: Sewing kit and basic materials included&#10;&#10;
+    Certification: Certificate in Professional Sewing and Tailoring
+    </string>
+    <string name="Landscaping_course_details">
+    Category: Environmental and Design&#10;&#10;
+    Level: Beginner to Intermediate&#10;&#10;
+    Prerequisites: hysical fitness for outdoor work&#10;&#10;
+    Materials: Basic tools provided, plant materials included&#10;&#10;
+    Certification: Landscape Design and Services Certificate
+    </string>
+    <string name="LifeSkill_course_details">
+    Category: Personal Development&#10;&#10;
+    Level: All levels&#10;&#10;
+    Prerequisites: Open to all participants&#10;&#10;
+    Materials: Workbook and resources provided&#10;&#10;
+    Certification: Life Skills Development Certificate
+    </string>
+    <string name="Child_Minding_course_details">
+    Category: Childcare and Education&#10;&#10;
+    Level: Beginner&#10;&#10;
+    Prerequisites: Background check required&#10;&#10;
+    Materials: Training manual and resources included&#10;&#10;
+    Certification: Child Minding Certificate
+    </string>
+    <string name="Cooking_course_details">
+    Category: Culinary Arts&#10;&#10;
+    Level: Beginner to Intermediate&#10;&#10;
+    Prerequisites: None required&#10;&#10;
+    Materials: All ingredients and equipment provided&#10;&#10;
+    Certification: Nutritious Family Cooking Certificate
+    </string>
+
+
+    <string name="course_summary">Comprehensive curriculum covering all essential topics</string>
+
+    <string name="First_Aid_outcomes">
+    Wounds and bleeding management and treatment&#10;&#10;
+        Burns and fractures assessment and care&#10;&#10;
+        Emergency scene management and safety protocols&#10;&#10;
+        Cardio-Pulmonary Resuscitation (CPR) techniques&#10;&#10;
+        Respiratory distress response including choking and blocked airway procedures&#10;&#10;
+    Patient assessment and monitoring&#10;&#10;
+    Emergency communication and reporting\&#10;&#10;
+    Legal and ethical considerations in first aid
+    </string>
+    <string name="learning_outcomes">
+    Water restrictions and the watering requirements of indigenous and exotic plants&#10;&#10;
+    Pruning and propagation of plants - techniques for healthy growth&#10;&#10;
+    Planting techniques for different plant types - proper spacing and care&#10;&#10;
+    Understanding domestic garden ecosystems&#10;&#10;
+    Seasonal care and maintenance schedules&#10;&#10;
+    Basic soil preparation and improvement&#10;&#10;
+    Garden tool selection and maintenance&#10;&#10;
+    Problem identification and solutions for common garden issues
+    </string>
+    <string name="sewing_learning_outcomes">
+    Wounds and bleeding management and treatment&#10;&#10;
+        Types of stitches - hand and machine techniques&#10;&#10;
+    Threading a sewing machine and proper maintenance&#10;&#10;
+    Sewing buttons, zips, hems and seams professionally&#10;&#10;
+    Alterations - fitting, adjusting, and modifying garments&#10;&#10;
+    Designing and sewing new garments from patterns&#10;&#10;
+    Pattern reading and adjustment techniques&#10;&#10;
+        Fabric selection and properties understanding&#10;&#10;
+    Finishing techniques and pressing methods
+    </string>
+    <string name="Landscaping_learning_outcomes">
+    Indigenous and exotic plants and trees - selection and care&#10;&#10;
+    Fixed structures design and installation (fountains, statues, benches, tables, built-in braai)&#10;&#10;
+    Balancing of plants and trees in a garden for optimal growth and aesthetics&#10;&#10;
+    Aesthetics of plant shapes and colours for visual appeal&#10;&#10;
+    Garden layout planning and design principles&#10;&#10;
+        Soil preparation and plant installation techniques&#10;&#10;
+    Irrigation system planning and maintenance&#10;&#10;
+    Seasonal garden care and maintenance schedules
+    </string>
+    <string name="LifeSkill_outcomes">
+    Opening a bank account - procedures, requirements, and banking basics&#10;&#10;
+    Basic labour law - understanding your rights as an employee&#10;&#10;
+        Basic reading and writing literacy - improving fundamental communication skills&#10;&#10;
+    Basic numeric literacy - essential mathematics for daily life&#10;&#10;
+    Understanding legal documents and contracts&#10;&#10;
+        Basic computer and digital literacy&#10;&#10;
+    Communication skills and conflict resolution&#10;&#10;
+        Time management and organization
+    </string>
+    <string name="Child_Minding_outcomes">
+    Birth to six-month old baby needs - feeding, sleeping, and development&#10;&#10;
+    Seven-month to one year old needs - weaning, mobility, and safety&#10;&#10;
+    Toddler needs - behavior management, activities, and development&#10;&#10;
+    Educational toys - selecting age-appropriate toys and activities&#10;&#10;
+        Safety protocols and childproofing techniques&#10;&#10;
+    Basic first aid for children and infants&#10;&#10;
+        Communication with parents and caregivers&#10;&#10;
+    Child development milestones and observations
+    </string>
+    <string name="Cooking_outcomes">
+    Nutritional requirements for a healthy body - understanding balanced nutrition&#10;&#10;
+    Types of protein, carbohydrates and vegetables - selection and preparation&#10;&#10;
+        Planning meals - creating weekly meal plans and shopping lists&#10;&#10;
+    Tasty and nutritious recipes - family-friendly healthy meals&#10;&#10;
+    Preparation and cooking of meals - efficient cooking techniques&#10;&#10;
+        Food safety and proper storage methods&#10;&#10;
+    Budget-friendly cooking and ingredient substitutions&#10;&#10;
+    Special dietary considerations and modifications
+    </string>
+    <string name="garden_outcomes">
+    Water restrictions and the watering requirements of indigenous and exotic plants&#10;&#10;
+    Pruning and propagation of plants - techniques for healthy growth&#10;&#10;
+    Planting techniques for different plant types - proper spacing and care&#10;&#10;
+    Understanding domestic garden ecosystems&#10;&#10;
+    Seasonal care and maintenance schedules&#10;&#10;
+    Basic soil preparation and improvement&#10;&#10;
+    Garden tool selection and maintenance&#10;&#10;
+    Problem identification and solutions for common garden issues
+    </string>
+
+
+    <string name="session_schedule">Sessions: 2 sessions per week</string>
+    <string name="sewing_session_schedule">Sessions: 4 sessions per week</string>
+    <string name="Landscaping_session_schedule">Sessions: 3 sessions per week</string>
+
+    <string name="First_Aid_schedule">Evening classes (6PM - 8PM)</string>
+    <string name="workshop_schedule">Weekend workshops (Saturday 9AM - 12PM)</string>
+    <string name="sewing_workshop_schedule">Flexible morning (9AM - 12PM) or afternoon (2PM - 5PM)</string>
+    <string name="Landscaping_schedule">Morning classes (8AM - 11AM)</string>
+    <string name="LifeSkill_schedule">Evening classes (6PM - 8PM)</string>
+    <string name="Child_Minding_schedule">Evening classes (6PM - 9PM)</string>
+    <string name="Cooking_schedule">Flexible: Morning (9AM - 12PM) or Evening (6PM - 9PM)</string>
+    <string name="Garden_schedule">Weekend workshops (Saturday 9AM - 12PM)</string>
+
+    <string name="First_Aid_sessions">Saturday practical workshops (9AM - 12PM)</string>
+    <string name="additional_sessions">Additional practice sessions available</string>
+    <string name="sewing_additional_sessions">Open workshop access</string>
+    <string name="Landscaping_additional_sessions">Field trips and project work</string>
+    <string name="LifeSkill_additional_sessions">Monthly Saturday workshops</string>
+    <string name="Child_Minding_additional_sessions">Saturday practical sessions</string>
+    <string name="Cooking_additional_sessions">Special cooking challenges</string>
+    <string name="Garden_sessions">Additional practice sessions available</string>
+
+    <!-- Fees page -->
+    <!-- Titles -->
+    <string name="title_calculate_fees">Calculate Total Fees</string>
+    <string name="title_fee_summary">Fee Summary</string>
+    <string name="title_six_month_courses">Six-Month Courses</string>
+    <string name="title_six_week_courses">Six-Week Courses</string>
+    <string name="title_discount_info">Discount Information</string>
+
+    <!-- Descriptions and Intro -->
+    <string name="intro_calculate_fees">Select the courses you are interested in to calculate your total fees. Discounts available for multiple course selections.</string>
+    <string name="desc_fee_summary">Select courses to see your total fees\n\nSelect courses above to calculate\nyour total fees</string>
+    <string name="desc_six_month_courses">Professional development programs for career advancement</string>
+    <string name="desc_six_week_courses">Focused skill workshops for quick learning</string>
+
+    <!-- Courses names (Six Month) -->
+    <string name="course_first_aid">First Aid</string>
+    <string name="course_sewing">Sewing</string>
+    <string name="course_landscaping">Landscaping</string>
+    <string name="course_life_skills">Life Skills</string>
+
+    <!-- Courses names (Six Week) -->
+    <string name="course_child_minding">Child Minding</string>
+    <string name="course_cooking">Cooking</string>
+    <string name="course_garden_maintenance">Garden Maintenance</string>
+
+    <!-- Prices -->
+    <string name="price_1500"> Course Price &#10;&#10; R1,500</string>
+    <string name="price_750"> Course Price &#10;&#10; R750</string>
+
+    <!-- Discount information -->
+    <string name="discount_5_percent">5% discount when selecting 2 courses</string>
+    <string name="discount_15_percent">15% discount when selecting 3 or more courses</string>
+    <string name="discount_note">*Discounts apply to the total</string>
+</resources>
